@@ -1,1 +1,1 @@
-Welcome to the xyo-sdk wiki!
+Welcome to the XYO SDK wiki
